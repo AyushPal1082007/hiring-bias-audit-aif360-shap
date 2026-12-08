@@ -2,7 +2,7 @@
 
 Auditing a hiring/loan style classifier for demographic bias, reducing that bias with **IBM AI Fairness 360 (AIF360)**, and explaining individual decisions with **SHAP**. Built in Google Colab.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/hiring-bias-audit-aif360-shap/blob/main/bias_audit.ipynb)
+
 
 ---
 
