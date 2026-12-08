@@ -219,6 +219,6 @@ By combining Logistic Regression, AIF360 and SHAP, this project explores bias de
 
 ---
 
-**Author:** Your Name
+**Author:** Ayush Pal
 
 **Tools:** Python | Pandas | NumPy | Scikit-learn | AIF360 | SHAP | Matplotlib | Seaborn
