@@ -34,16 +34,7 @@ Download: search **"Adult Census Income"** on Kaggle and upload `adult.csv` in C
 6. **Compare models**: fairness metrics, group-wise selection rate / TPR / FPR, accuracy vs fairness trade-off
 7. **SHAP explainability**: global importance, beeswarm plot, proxy feature analysis, waterfall plots for individuals, plain-English explanations
 
-## Results
 
-| Model | Accuracy | Stat. Parity Diff | Disparate Impact | Equal Opp. Diff | Avg Odds Diff |
-|---|---|---|---|---|---|
-| Baseline | | | | | |
-| Reweighing | | | | | |
-| EqOdds Post-proc | | | | | |
-| Reject Option | | | | | |
-
-*(fill in from your notebook output)*
 
 ## Key Findings
 - The bias is already in the training data: men receive the favourable label far more often than women, and the model learns it.
@@ -85,5 +76,4 @@ shap
 - AIF360 prints warnings about optional modules (`fairlearn`, `inFairness`). They are harmless because this project doesn't use those algorithms.
 - Fairness metrics are only one part of responsible AI. Real hiring or lending systems should keep a human in the loop.
 
-## Author
-**Ayush**: [GitHub](https://github.com/YOUR_USERNAME)
+
